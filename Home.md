@@ -8,7 +8,7 @@ Guides:
 
 Checklists:
 
-* [behavioural-indicators.md](behavioural-indicators.md)
+* [Behavioural indicators checklist](behavioural-indicators.md)
 * [android-inspection.md](android-inspection.md)
 * [ios-inspection.md](ios-inspection.md)
 
