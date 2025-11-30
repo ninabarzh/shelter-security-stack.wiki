@@ -1,10 +1,10 @@
 Docs:
 
-* [Setup](setup.md)
-* [Detection](detection.md)
-* [Daily usage guide](usage.md)
-* [Emergency](emergency.md)
-* [Troubleshooting](troubleshooting.md)
+* [Setup guide](setup.md) - Installation instructions for the Shelter Security Stack
+* [Detection guide](detection.md) - Stalkerware indicators and detection methods
+* [Daily usage guide](usage.md) - For shelter staff conducting device analysis
+* [Emergency](emergency.md) - When stalkerware is confirmed on a client's device
+* [Troubleshooting](troubleshooting.md) - Common issues and solutions for the Shelter Security Stack
 
 Checklists:
 
