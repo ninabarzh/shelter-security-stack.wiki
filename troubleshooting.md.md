@@ -2,8 +2,6 @@
 
 **Common issues and solutions for the Shelter Security Stack**
 
----
-
 ## Old PC/server issues
 
 ### Zeek won't start
@@ -173,8 +171,6 @@ sudo nano /var/ossec/etc/ossec.conf
 # Find <logall> and set to no if too much
 ```
 
----
-
 ## Raspberry Pi issues
 
 ### Cannot connect to PiRogue WiFi
@@ -305,8 +301,6 @@ df -h
 find /var/log/pirogue -name "*.pcap" -mtime +7 -delete
 ```
 
----
-
 ## Pi-hole issues
 
 ### Domains not being blocked
@@ -420,8 +414,6 @@ pihole -w mask.icloud.com
 pihole -w connectivitycheck.gstatic.com
 ```
 
----
-
 ## Network issues
 
 ### Devices can't reach each other
@@ -526,7 +518,6 @@ nameserver 1.1.1.1  # Cloudflare
 echo "nameserver 1.1.1.1" | sudo tee /etc/resolv.conf
 ```
 
----
 
 ## Device analysis issues
 
@@ -567,7 +558,6 @@ adb devices
 - Install manufacturer's USB drivers
 - Or install universal ADB drivers
 
----
 
 ## General system issues
 
@@ -625,7 +615,6 @@ sudo apt-get clean
 sudo apt-get autoclean
 ```
 
----
 
 ## Getting help
 
@@ -675,6 +664,5 @@ sudo apt-get autoclean
 * **Aile, Kadın, Çocuk ve Engelli Sosyal Hizmet Danışma Hattı (ALO 183)** : **183** (ücretsiz, 24/7)
 * **Şiddet durumunda danışmanlık, barınma ve sosyal destek** : ALO 183 üzerinden
 
----
 
 **When in doubt, check the logs. Most issues leave traces in `/var/log/` or service-specific log directories.**
