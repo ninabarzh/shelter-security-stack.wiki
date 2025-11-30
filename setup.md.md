@@ -1,4 +1,4 @@
-# Setup Guide
+# Setup guide
 
 **Installation instructions for the Shelter Security Stack**
 
