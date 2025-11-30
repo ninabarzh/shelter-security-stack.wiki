@@ -2,7 +2,7 @@ Docs:
 
 * [Setup](setup.md)
 * [Detection](detection.md)
-* [Usage](usage.md)
+* [Daily usage guide](usage.md)
 * [Emergency](emergency.md)
 * [Troubleshooting](troubleshooting.md)
 
