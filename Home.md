@@ -9,6 +9,6 @@ Guides:
 Checklists:
 
 * [Behavioural indicators checklist](behavioural-indicators.md)
-* [android-inspection.md](android-inspection.md)
+* [Android device inspection checklist](android-inspection.md)
 * [ios-inspection.md](ios-inspection.md)
 
