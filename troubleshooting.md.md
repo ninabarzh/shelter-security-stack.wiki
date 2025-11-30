@@ -1,4 +1,4 @@
-# Troubleshooting Guide
+# Troubleshooting guide
 
 **Common issues and solutions for the Shelter Security Stack**
 
