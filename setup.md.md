@@ -16,11 +16,11 @@
 - [ ] Optional: Second Raspberry Pi for Pi-hole
 
 **Downloads:**
-- [ ] This repository: `git clone [YOUR-REPO-URL]`
+- [ ] This repository: `git clone git@github.com:ninabarzh/shelter-security-stack.git`
 - [ ] Balena Etcher: https://etcher.balena.io/
 - [ ] PiRogue OS: https://github.com/PiRogueToolSuite/pirogue-os/releases/latest
 
-**Information you'll need:**
+**Information you will need:**
 - [ ] Your network's router IP (usually 192.168.1.1)
 - [ ] Available IP addresses for devices
 - [ ] WiFi password for your network (to set up PiRogue)
