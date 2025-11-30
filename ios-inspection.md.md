@@ -4,36 +4,42 @@
 
 ---
 
-## Pre-Inspection
+## Pre-inspection
 
 - [ ] Private room secured
 - [ ] Client consent obtained verbally
 - [ ] PiRogue WiFi password ready
 - [ ] Evidence folder created for client
 
+
 **Client Name:** _______________
+
 **Date:** _______________
+
 **Analyst:** _______________
+
 **Device Model:** _______________
+
 **iOS Version:** _______________
+
 
 ---
 
-## Phase 1: PiRogue Network Analysis (30 mins)
+## Phase 1: PiRogue network analysis (30 mins)
 
 ### Setup
 - [ ] Client connected iPhone/iPad to PiRogue WiFi
 - [ ] Started capture: `pirogue-intercept-gated start`
 - [ ] Capture running for 10+ minutes
 
-### During Capture - Have Client:
+### During capture - have client:
 - [ ] Open messaging apps (iMessage, WhatsApp, Signal)
 - [ ] Check email
 - [ ] Browse social media briefly
 - [ ] Use any "suspicious" apps they've noticed
 - [ ] Let phone sit idle for 2-3 minutes (check background activity)
 
-### Review Dashboard Results:
+### Review dashboard results:
 - [ ] Any red flags shown?
 - [ ] Unknown apps making connections?
 - [ ] Regular beaconing patterns?
@@ -42,52 +48,65 @@
 - [ ] Excessive Find My iPhone / iCloud activity?
 
 **Notes:**
+
 _________________________________________
+
 _________________________________________
+
 _________________________________________
+
 
 ---
 
-## Phase 2: Apple Account Security
+## Phase 2: Apple account security
 
-### Check Logged-In Devices
+### Check logged-in devices
 **Settings → [Name at top] → Scroll down to devices**
 
 - [ ] List all devices shown
-- [ ] Client recognizes ALL devices?
+- [ ] Client recognises ALL devices?
 - [ ] Any unknown devices logged in?
 - [ ] Old devices that should be removed?
 
 **Devices found:**
+
 1. _______________
+
 2. _______________
+
 3. _______________
+
 4. _______________
+
 
 **Unknown devices:** _________________________________________
 
-### Two-Factor Authentication
+
+### Two-factor authentication
+
 **Settings → [Name] → Sign-In & Security → Two-Factor Authentication**
 
 - [ ] 2FA is enabled?
-- [ ] Trusted phone numbers listed - all recognized?
+- [ ] Trusted phone numbers listed - all recognised?
 - [ ] Unknown numbers receiving codes?
 
 **Unknown trusted numbers:** _________________________________________
 
-### Password & Security
+### Password & security
+
 **Settings → [Name] → Password & Security**
 
 - [ ] Review "Apps Using Apple ID"
-- [ ] All apps recognized?
+- [ ] All apps recognised?
 - [ ] Suspicious third-party apps with access?
 
 **Unknown apps with Apple ID access:**
+
 _________________________________________
 
 ---
 
-## Phase 3: Location & Tracking Settings
+## Phase 3: Location & tracking settings
 
 ### Find My
 **Settings → [Name] → Find My**
@@ -95,19 +114,25 @@ _________________________________________
 - [ ] Find My iPhone: (ON/OFF) - Document current state
 - [ ] Share My Location: **Is this ON?** ⚠️
   - [ ] If ON, who is it shared with?
-  - [ ] Does client recognize all people?
+  - [ ] Does client recognise all people?
 - [ ] Family Sharing location visible to others?
 
 **Location shared with:**
+
 1. _______________
+
 2. _______________
+
 3. _______________
+
 
 **Unknown people:** _________________________________________
 
-**CRITICAL:** If "Share My Location" is ON and client doesn't recognize everyone, this is the tracking method.
 
-### Location Services
+**CRITICAL:** If "Share My Location" is ON and client doesn't recognise everyone, this is the tracking method.
+
+### Location services
+
 **Settings → Privacy & Security → Location Services**
 
 - [ ] Review ALL apps with location access
@@ -115,14 +140,19 @@ _________________________________________
 - [ ] Unexpected apps with location?
 
 **Apps with "Always" location access:**
+
 1. _______________
+
 2. _______________
+
 3. _______________
+
 
 **Unexpected location access:**
 _________________________________________
 
-### Significant Locations
+### Significant locations
+
 **Settings → Privacy & Security → Location Services → System Services → Significant Locations**
 
 - [ ] Is this enabled?
@@ -133,9 +163,10 @@ _________________________________________
 
 ---
 
-## Phase 4: Screen Time & Family Sharing
+## Phase 4: Screen time & family sharing
 
-### Screen Time
+### Screen time
+
 **Settings → Screen Time**
 
 - [ ] Is Screen Time enabled?
@@ -145,35 +176,42 @@ _________________________________________
 
 **If remotely managed:**
 - [ ] Who is the "parent" account?
-- [ ] Does client recognize them?
+- [ ] Does client recognise them?
 - [ ] Did client set this up, or was it done to them?
 
 **Remote management details:**
 _________________________________________
 
-### Family Sharing
+### Family sharing
+
 **Settings → [Name] → Family Sharing**
 
 - [ ] Is client in a Family Sharing group?
-- [ ] Who is the organizer?
+- [ ] Who is the organiser?
 - [ ] Who are the other members?
-- [ ] Does client recognize everyone?
+- [ ] Does client recognise everyone?
 - [ ] What is being shared? (Purchases, Storage, Location?)
 
 **Family members:**
+
 1. _______________
+
 2. _______________
+
 3. _______________
 
+
 **Unknown members:** _________________________________________
+
 
 **CRITICAL:** Family Sharing can allow location tracking, purchase history visibility, and more. If abuser is organizer, they have significant control.
 
 ---
 
-## Phase 5: Configuration Profiles & MDM
+## Phase 5: Configuration profiles & MDM
 
-### Check for Profiles
+### Check for profiles
+
 **Settings → General → VPN & Device Management**
 
 - [ ] Are there any profiles installed?
@@ -182,29 +220,31 @@ _________________________________________
 **If profiles exist:**
 
 **Profile Name:** _______________
-- [ ] Client recognizes this?
+- [ ] Client recognises this?
 - [ ] When was it installed?
 - [ ] Who installed it?
 
 **Profile Name:** _______________
-- [ ] Client recognizes this?
+- [ ] Client recognises this?
 - [ ] When was it installed?
 - [ ] Who installed it?
 
 **Unknown or suspicious profiles:** _________________________________________
 
+
 **CRITICAL:** Configuration profiles can enable tracking, install apps, and control device remotely. Unknown profiles are HIGH PRIORITY indicators.
 
 ### Check for MDM (Mobile Device Management)
+
 - [ ] Look for "Mobile Device Management" or "Remote Management"
-- [ ] If present, device is being managed by organization/individual
+- [ ] If present, device is being managed by organisation/individual
 - [ ] Does client work for company that manages devices?
 
 **If MDM found and not work-related:** MAJOR RED FLAG
 
 ---
 
-## Phase 6: App Inspection
+## Phase 6: App inspection
 
 ### All Installed Apps
 - [ ] Swipe through all home screens
@@ -213,9 +253,11 @@ _________________________________________
 - [ ] Look for apps trying to look like system apps
 
 **Suspicious apps:**
+
 _________________________________________
 
-### App Permissions
+
+### App permissions
 **Settings → Privacy & Security → (each category)**
 
 Review each category:
@@ -228,8 +270,11 @@ Review each category:
 - [ ] **Camera** - Unexpected apps?
 
 **Apps with excessive permissions:**
+
 _________________________________________
+
 _________________________________________
+
 
 ### Focus/Do Not Disturb Sharing
 **Settings → Focus**
@@ -242,7 +287,7 @@ _________________________________________
 
 ---
 
-## Phase 7: iCloud & Backup Settings
+## Phase 7: iCloud & backup settings
 
 ### iCloud Settings
 **Settings → [Name] → iCloud**
@@ -269,9 +314,10 @@ _________________________________________
 
 ---
 
-## Phase 8: Messages & Communication
+## Phase 8: Messages & communication
 
-### iMessage Settings
+### iMessage settings
+
 **Settings → Messages**
 
 - [ ] Text Message Forwarding enabled?
@@ -279,9 +325,10 @@ _________________________________________
 - [ ] Unknown devices receiving texts?
 
 **Devices receiving message forwards:**
+
 _________________________________________
 
-### Call Forwarding
+### Call forwarding
 **Settings → Phone → Call Forwarding**
 
 - [ ] Call forwarding enabled?
@@ -296,9 +343,10 @@ _________________________________________
 
 **Forwarding found:** _________________________________________
 
+
 ---
 
-## Phase 9: AirDrop & Handoff
+## Phase 9: AirDrop & hand-off
 
 ### AirDrop
 **Control Center → AirDrop**
@@ -309,13 +357,13 @@ _________________________________________
 ### Handoff
 **Settings → General → AirPlay & Handoff**
 
-- [ ] Handoff enabled?
+- [ ] Hand-off enabled?
 - [ ] Other devices can "continue" work from this iPhone
-- [ ] All devices listed are recognized?
+- [ ] All devices listed are recognised?
 
 ---
 
-## Phase 10: Battery & Data Usage
+## Phase 10: Battery & data usage
 
 ### Battery Usage
 **Settings → Battery**
@@ -325,9 +373,11 @@ _________________________________________
 - [ ] Unknown apps using significant battery?
 
 **Suspicious battery usage:**
+
 _________________________________________
 
-### Cellular Data
+### Cellular data
+
 **Settings → Cellular (or Mobile Data)**
 
 - [ ] Review data usage by app
@@ -336,6 +386,7 @@ _________________________________________
 
 **Suspicious data usage:**
 _________________________________________
+
 
 ---
 
@@ -359,26 +410,26 @@ _________________________________________
 
 ## Phase 12: Documentation
 
-### Findings Summary
+### Findings summary
 
-**Stalkerware/Tracking Indicators Found:**
+**Stalkerware/tracking indicators found:**
 - [ ] Unknown devices in Apple ID
-- [ ] Location sharing enabled to unrecognized person
+- [ ] Location sharing enabled to unrecognised person
 - [ ] Configuration profiles installed
 - [ ] MDM/remote management active
-- [ ] Family Sharing with unrecognized members
+- [ ] Family Sharing with unrecognised members
 - [ ] Screen Time managed remotely
 - [ ] Message/call forwarding to unknown number
-- [ ] Beaconing network behavior (from PiRogue)
+- [ ] Beaconing network behaviour (from PiRogue)
 - [ ] Connections to stalkerware domains
 
-**Confidence Level:**
+**Confidence level:**
 - [ ] HIGH - Multiple indicators, clear tracking methods
 - [ ] MEDIUM - Suspicious settings but not confirmed
 - [ ] LOW - No clear indicators found
 - [ ] NONE - Device appears secure
 
-**Tracking Method Identified:**
+**Tracking method identified:**
 - [ ] Find My location sharing
 - [ ] Family Sharing location tracking
 - [ ] Configuration profile
@@ -397,7 +448,8 @@ _________________________________________
 
 _________________________________________
 
-### Evidence Collected:
+### Evidence collected:
+
 - [ ] PiRogue capture files
 - [ ] Screenshots of suspicious settings
 - [ ] List of Apple ID devices
@@ -408,18 +460,20 @@ _________________________________________
 
 ---
 
-## Phase 13: Next Steps
+## Phase 13: Next steps
 
 Based on findings:
 
 **If HIGH confidence tracking:**
-- [ ] Follow EMERGENCY.md protocol
+
+- [ ] Follow [emergency protocol](emergency.md)
 - [ ] Contact DV advocate immediately
 - [ ] Do NOT change settings yet if client at risk
 - [ ] Preserve all evidence
 - [ ] Schedule safety planning meeting
 
 **Specific tracking methods to address:**
+
 - [ ] Remove from Family Sharing
 - [ ] Disable location sharing
 - [ ] Change Apple ID password (after safety plan)
@@ -427,7 +481,8 @@ Based on findings:
 - [ ] Remove unknown devices from Apple ID
 
 **If MEDIUM suspicion:**
-- [ ] Re-analyze with PiRogue over longer period
+
+- [ ] Re-analyse with PiRogue over longer period
 - [ ] Monitor for additional indicators
 - [ ] Educate client on suspicious settings
 - [ ] Schedule follow-up in 1 week
@@ -449,7 +504,7 @@ Based on findings:
 
 ## Analyst Signature
 
-**I completed this analysis following shelter protocols and prioritizing client safety.**
+**I completed this analysis following shelter protocols and prioritising client safety.**
 
 Analyst Name: _______________  
 
@@ -470,7 +525,7 @@ Time: _______________
 - Family Sharing (if client knows all members)
 - Screen Time (if client set it up for themselves)
 - iCloud sync of Photos, Messages, etc.
-- Handoff between client's own devices
+- Hand-off between client's own devices
 - Apple Pay
 - Apple Watch connection
 
@@ -483,7 +538,7 @@ Time: _______________
 **Highest Priority Indicators:**
 
 1. **Configuration Profiles** - Should almost never be present on personal devices
-2. **Unknown Family Sharing Organizer** - Gives significant control
+2. **Unknown Family Sharing Organiser** - Gives significant control
 3. **Screen Time Managed Remotely** - "Parent" has full visibility and control
 4. **Location Shared with Unknown Person** - Direct tracking
 5. **Unknown Devices in Apple ID** - All data accessible from those devices
