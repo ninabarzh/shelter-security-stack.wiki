@@ -67,7 +67,7 @@ sudo apt install -y git
 
 # Clone this repository
 cd /opt
-sudo git clone [YOUR-REPO-URL] shelter-security
+sudo git clone git@github.com:ninabarzh/shelter-security-stack.git shelter-security
 sudo chown -R $USER:$USER /opt/shelter-security
 cd /opt/shelter-security
 ```
@@ -259,7 +259,7 @@ scp /opt/shelter-security/setup-pihole.sh pi@192.168.1.12:~/
 
 # Or download directly on Pi:
 cd ~
-wget [YOUR-REPO-URL]/setup-pihole.sh
+wget git@github.com:ninabarzh/shelter-security-stack.git/setup-pihole.sh
 chmod +x setup-pihole.sh
 
 # Run installation
