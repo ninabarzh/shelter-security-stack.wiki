@@ -47,13 +47,7 @@
 - [ ] Unusual data uploads?
 - [ ] Excessive Find My iPhone / iCloud activity?
 
-**Notes:**
-
-_________________________________________
-
-_________________________________________
-
-_________________________________________
+**Notes:** _________________________________________
 
 
 ---
@@ -100,9 +94,7 @@ _________________________________________
 - [ ] All apps recognised?
 - [ ] Suspicious third-party apps with access?
 
-**Unknown apps with Apple ID access:**
-
-_________________________________________
+**Unknown apps with Apple ID access:** _________________________________________
 
 ---
 
@@ -148,8 +140,7 @@ _________________________________________
 3. _______________
 
 
-**Unexpected location access:**
-_________________________________________
+**Unexpected location access:** _________________________________________
 
 ### Significant locations
 
@@ -179,8 +170,7 @@ _________________________________________
 - [ ] Does client recognise them?
 - [ ] Did client set this up, or was it done to them?
 
-**Remote management details:**
-_________________________________________
+**Remote management details:** _________________________________________
 
 ### Family sharing
 
@@ -252,9 +242,7 @@ _________________________________________
 - [ ] Look for unfamiliar apps
 - [ ] Look for apps trying to look like system apps
 
-**Suspicious apps:**
-
-_________________________________________
+**Suspicious apps:** _________________________________________
 
 
 ### App permissions
@@ -269,12 +257,7 @@ Review each category:
 - [ ] **Microphone** - Unexpected apps?
 - [ ] **Camera** - Unexpected apps?
 
-**Apps with excessive permissions:**
-
-_________________________________________
-
-_________________________________________
-
+**Apps with excessive permissions:** _________________________________________
 
 ### Focus/Do Not Disturb Sharing
 **Settings → Focus**
@@ -324,9 +307,7 @@ _________________________________________
 - [ ] If yes, which devices? All recognized?
 - [ ] Unknown devices receiving texts?
 
-**Devices receiving message forwards:**
-
-_________________________________________
+**Devices receiving message forwards:** _________________________________________
 
 ### Call forwarding
 **Settings → Phone → Call Forwarding**
@@ -372,9 +353,7 @@ _________________________________________
 - [ ] Apps active in background unexpectedly?
 - [ ] Unknown apps using significant battery?
 
-**Suspicious battery usage:**
-
-_________________________________________
+**Suspicious battery usage:** _________________________________________
 
 ### Cellular data
 
@@ -384,8 +363,7 @@ _________________________________________
 - [ ] Apps using data in background unexpectedly?
 - [ ] Unknown apps transferring data?
 
-**Suspicious data usage:**
-_________________________________________
+**Suspicious data usage:** _________________________________________
 
 
 ---
@@ -438,15 +416,7 @@ _________________________________________
 - [ ] Screen Time parental controls
 - [ ] Message forwarding
 
-**Detailed Notes:**
-
-_________________________________________
-
-_________________________________________
-
-_________________________________________
-
-_________________________________________
+**Detailed Notes:** _________________________________________
 
 ### Evidence collected:
 
