@@ -2,8 +2,6 @@
 
 **When stalkerware is confirmed on a client's device**
 
----
-
 ## CRITICAL SAFETY PRINCIPLES
 
 ### NEVER Remove Stalkerware Whilst Client Is At Risk
@@ -17,8 +15,6 @@
 ### ALWAYS Safety Plan First, Remove Second
 
 The technology is secondary to the person's safety.
-
----
 
 ## Response checklist
 
@@ -311,8 +307,6 @@ Long press suspicious apps → Remove App
 4. **Consider new device** - If financially possible
 5. **Tighten security** - Screen lock, no leaving phone unattended
 
----
-
 ## Emergency Contacts Template
 
 **Print this and keep with device:**
@@ -346,8 +340,6 @@ Phone: ________________
 Safe Word (if client calls in danger): ________________
 
 
----
-
 ## If abuser becomes aware
 
 **If abuser confronts client about stalkerware removal:**
@@ -363,8 +355,6 @@ Safe Word (if client calls in danger): ________________
 - Call 999 immediately
 - Activate shelter emergency protocols
 - Document everything for restraining order
-
----
 
 ## Key Reminders
 
@@ -389,7 +379,5 @@ Safe Word (if client calls in danger): ________________
 - Preserving evidence properly
 - Respecting client's autonomy
 - Prioritising safety over all else
-
----
 
 **When stalkerware is found, take a breath. This is serious, but you have a protocol. Follow it. Coordinate with experts. Put safety first.**
