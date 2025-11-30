@@ -261,38 +261,38 @@ Long press suspicious apps → Remove App
 
 1. **Account Security Audit**
 
-[ ] Change email password (primary & recovery)
-[ ] Change all banking passwords
-[ ] Change social media passwords
-[ ] Change phone carrier account password
-[ ] Enable 2FA everywhere (authenticator app)
-[ ] Review all connected apps/services
-[ ] Revoke access to suspicious third-party apps
+* [ ] Change email password (primary & recovery)
+* [ ] Change all banking passwords
+* [ ] Change social media passwords
+* [ ] Change phone carrier account password
+* [ ] Enable 2FA everywhere (authenticator app)
+* [ ] Review all connected apps/services
+* [ ] Revoke access to suspicious third-party apps
 
 2. **Device Settings**
 
-[ ] Disable location services (except when needed)
-[ ] Review ALL app permissions
-[ ] Disable app installs from unknown sources (Android)
-[ ] Enable Find My Device lock (but understand abuser can't access)
-[ ] Set up screen lock with strong PIN/password
-[ ] Disable lock screen notifications (privacy)
+* [ ] Disable location services (except when needed)
+* [ ] Review ALL app permissions
+* [ ] Disable app installs from unknown sources (Android)
+* [ ] Enable Find My Device lock (but understand abuser can't access)
+* [ ] Set up screen lock with strong PIN/password
+* [ ] Disable lock screen notifications (privacy)
 
 **Communication Security**
 
-[ ] New phone number (if possible)
-[ ] Signal/WhatsApp for messaging (encrypted)
-[ ] Disappearing messages enabled
-[ ] Only share new number with trusted people
-[ ] Do NOT post on social media yet
+* [ ] New phone number (if possible)
+* [ ] Signal/WhatsApp for messaging (encrypted)
+* [ ] Disappearing messages enabled
+* [ ] Only share new number with trusted people
+* [ ] Do NOT post on social media yet
 
 **Ongoing Monitoring**
 
-[ ] Check PiRogue weekly for 1 month
-[ ] Review Google/Apple account devices weekly
-[ ] Monitor for unusual battery drain
-[ ] Watch for behaviour suggesting abuser has info
-[ ] Return to shelter if ANY concerns
+* [ ] Check PiRogue weekly for 1 month
+* [ ] Review Google/Apple account devices weekly
+* [ ] Monitor for unusual battery drain
+* [ ] Watch for behaviour suggesting abuser has info
+* [ ] Return to shelter if ANY concerns
 
 ### Phase 7: If Removal Fails or Stalkerware Returns
 
