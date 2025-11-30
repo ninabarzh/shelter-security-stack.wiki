@@ -2,8 +2,6 @@
 
 **For shelter staff conducting device analysis**
 
----
-
 ## When to analyse a device
 
 ### Red flag situations
@@ -13,8 +11,6 @@
 - Client feels they're being tracked but can't prove it
 - Phone behaves strangely (warm, battery drain, apps opening)
 - Client is planning to leave abuser (pre-safety check)
-
----
 
 ## Phone analysis workflow
 
@@ -162,8 +158,6 @@ sudo ./export-evidence.sh client-name
 - Ensure client has safe place to go
 - Only remove once client is safe
 
----
-
 ## Dashboard monitoring
 
 ### Daily dashboard checks (10 mins/day)
@@ -202,8 +196,6 @@ tail -f /opt/zeek/logs/current/notice.log | grep -i stalkerware
 tail -f /opt/zeek/logs/current/stalkerware.log
 ```
 
----
-
 ## Alert response
 
 ### When you get an alert
@@ -236,8 +228,6 @@ tail -f /opt/zeek/logs/current/stalkerware.log
       /opt/shelter-security/evidence/client-name/
 ```
 
----
-
 ## Weekly tasks
 
 **Monday: System Health Check (15 mins)**
@@ -263,8 +253,6 @@ sudo ./scripts/backup.sh
 # Store backup on external drive
 # Keep for legal/court purposes
 ```
-
----
 
 ## Common findings & what they mean
 
@@ -302,8 +290,6 @@ sudo ./scripts/backup.sh
 
 **Action:** Ask client if they had maps/navigation open. If not, investigate.
 
----
-
 ## Who to call
 
 **Client safety concerns:**
@@ -317,8 +303,6 @@ sudo ./scripts/backup.sh
 **Legal/evidence questions:**
 - Legal advocate: [Add your contact]
 - Police liaison: [Add your contact]
-
----
 
 ## Tips for success
 
@@ -338,8 +322,6 @@ sudo ./scripts/backup.sh
 - ❌ Promise absolute certainty ("We checked everything")
 - ❌ Use jargon - speak plainly
 
----
-
 ## Additional resources
 
 - [Detection](detection.md) - Detailed indicators
@@ -347,7 +329,5 @@ sudo ./scripts/backup.sh
 * [Behavioural indicators checklist](behavioural-indicators.md)
 * [Android device inspection checklist](android-inspection.md)
 * [iOS device inspection checklist](ios-inspection.md)
-
----
 
 **Detection is both science and art. Trust the tools, but also trust the client.**
