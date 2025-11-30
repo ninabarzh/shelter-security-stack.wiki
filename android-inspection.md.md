@@ -4,7 +4,7 @@
 
 ---
 
-## Pre-Inspection
+## Pre-inspection
 
 - [ ] Private room secured
 - [ ] Client consent obtained verbally
@@ -24,41 +24,34 @@
 
 ---
 
-## Phase 1: PiRogue Network Analysis (30 mins)
+## Phase 1: PiRogue network analysis (30 mins)
 
 ### Setup
 - [ ] Client connected phone to PiRogue WiFi
 - [ ] Started capture: `pirogue-intercept-gated start`
 - [ ] Capture running for 10+ minutes
 
-### During Capture - Have Client:
+### During capture - have client:
 - [ ] Open messaging apps (WhatsApp, SMS, Signal)
 - [ ] Check email
 - [ ] Browse social media briefly
 - [ ] Use any "suspicious" apps they've noticed
 - [ ] Let phone sit idle for 2-3 minutes (check background activity)
 
-### Review Dashboard Results:
+### Review dashboard results:
 - [ ] Any red flags shown?
 - [ ] Unknown apps making connections?
 - [ ] Regular beaconing patterns?
 - [ ] Connections to known stalkerware domains?
 - [ ] Unusual data uploads?
 
-**Notes:**
-
-_________________________________________
-
-_________________________________________
-
-_________________________________________
-
+**Notes:** _________________________________________
 
 ---
 
-## Phase 2: Enable Developer Mode
+## Phase 2: Enable developer mode
 
-### Instructions for Client:
+### Instructions for client:
 1. Settings → About Phone (or About Device)
 2. Find "Build Number"
 3. Tap "Build Number" 7 times rapidly
@@ -72,16 +65,16 @@ _________________________________________
 
 ---
 
-## Phase 3: ADB Analysis
+## Phase 3: ADB analysis
 
-### Check ADB Connection
+### Check ADB connection
 ```bash
 adb devices
 # Should show device serial number
 ```
 - [ ] ADB connected successfully
 
-### List All Apps (Including Hidden)
+### List all apps (Including Hidden)
 ```bash
 adb shell pm list packages -3 | sort > apps_third_party.txt
 adb shell pm list packages -s | sort > apps_system.txt
@@ -91,7 +84,7 @@ adb shell pm list packages -d | sort > apps_disabled.txt
 - [ ] App lists exported
 - [ ] Files saved to evidence folder
 
-### Review Third-Party Apps
+### Review third-party apps
 Look for suspicious names in `apps_third_party.txt`:
 
 **Known stalkerware package patterns:**
@@ -103,14 +96,10 @@ Look for suspicious names in `apps_third_party.txt`:
 - [ ] `com.mobile.spy`
 - [ ] Generic names: "Device Health", "System Update", "Wi-Fi Manager"
 
-**Suspicious apps found:**
-
-_________________________________________
-
-_________________________________________
+**Suspicious apps found:** _________________________________________
 
 
-### Check Device Admin Apps
+### Check device admin apps
 ```bash
 adb shell dumpsys device_policy | grep -A 5 "Admin Component"
 ```
@@ -120,14 +109,10 @@ adb shell dumpsys device_policy | grep -A 5 "Admin Component"
 - [ ] All apps recognised as legitimate?
 - [ ] Unknown admin apps found?
 
-**Unknown admin apps:**
-
-_________________________________________
-
-_________________________________________
+**Unknown admin apps:** _________________________________________
 
 
-### Check Accessibility Services
+### Check accessibility services
 ```bash
 adb shell settings get secure enabled_accessibility_services
 ```
@@ -137,9 +122,7 @@ adb shell settings get secure enabled_accessibility_services
 - [ ] TalkBack or legitimate services only?
 - [ ] Unknown accessibility apps?
 
-**Notes:**
-
-_________________________________________
+**Notes:** _________________________________________
 
 ### Battery Stats (Identify Hidden Activity)
 ```bash
@@ -151,9 +134,7 @@ Look for apps using battery when they shouldn't be:
 - [ ] Apps running in background unexpectedly?
 - [ ] High battery drain from unknown apps?
 
-**Suspicious activity:**
-
-_________________________________________
+**Suspicious activity:** _________________________________________
 
 ### App Permissions Audit
 ```bash
@@ -171,16 +152,11 @@ adb shell dumpsys package PACKAGE_NAME | grep permission
 - [ ] Camera/microphone (when shouldn't need it)
 - [ ] Contacts access (when shouldn't need it)
 
-**List apps with concerning permissions:**
-
-_________________________________________
-
-_________________________________________
-
+**List apps with concerning permissions:** _________________________________________
 
 ---
 
-## Phase 4: Manual Device Inspection
+## Phase 4: Manual device inspection
 
 ### Settings → Apps
 - [ ] Settings → Apps → Show system apps
@@ -190,60 +166,48 @@ _________________________________________
   - [ ] Apps with no icon
   - [ ] Duplicate apps (e.g., two "Calculator" apps)
 
-**Suspicious apps found:**
+**Suspicious apps found:** _________________________________________
 
-_________________________________________
-
-### Device Administrators
+### Device administrators
 - [ ] Settings → Security → Device administrators (or Device admin apps)
 - [ ] Review list of apps with admin access
 - [ ] Recognise all of them?
 
-**Unknown admin apps:**
+**Unknown admin apps:** _________________________________________
 
-_________________________________________
-
-### Accessibility Services
+### Accessibility services
 - [ ] Settings → Accessibility → Installed services
 - [ ] Review list of services
 - [ ] TalkBack, Select to Speak are normal
 - [ ] Unknown services using accessibility?
 
-**Unknown accessibility services:**
+**Unknown accessibility services:** _________________________________________
 
-_________________________________________
-
-### Special App Access
+### Special app access
 - [ ] Settings → Apps → Special app access
 - [ ] Battery optimisation → Apps NOT optimised (these run in background)
 - [ ] Display over other apps → Apps allowed to overlay
 - [ ] Usage access → Apps that can see usage stats
 
-**Apps with unusual special access:**
+**Apps with unusual special access:** _________________________________________
 
-_________________________________________
-
-### Google Account Security
+### Google account security
 - [ ] Settings → Google → Manage Google Account → Security
 - [ ] "Your devices" → Review all logged-in devices
 - [ ] Unknown devices?
 - [ ] Old devices that should be removed?
 
-**Unknown devices:**
+**Unknown devices:** _________________________________________
 
-_________________________________________
-
-### Location Settings
+### Location settings
 - [ ] Settings → Location → App location permissions
 - [ ] Review which apps have location access
 - [ ] "Allow all the time" should be MINIMAL (maps, emergency apps)
 - [ ] Unexpected apps with location?
 
-**Apps with unexpected location access:**
+**Apps with unexpected location access:** _________________________________________
 
-_________________________________________
-
-### SMS Forwarding Rules
+### SMS Forwarding rules
 - [ ] Open Messages app → Settings
 - [ ] Check for any forwarding rules
 - [ ] Check for any unusual settings
@@ -251,17 +215,15 @@ _________________________________________
 - [ ] No forwarding found
 - [ ] Forwarding found: _______________
 
-### Recent Apps
+### Recent apps
 - [ ] Press recent apps button (square or three lines)
 - [ ] Look for unfamiliar apps that were running
 
-**Unfamiliar recent apps:**
-
-_________________________________________
+**Unfamiliar recent apps:** _________________________________________
 
 ---
 
-## Phase 5: Photography Evidence
+## Phase 5: Photography evidence
 
 ### Take Screenshots:
 ```bash
@@ -283,9 +245,9 @@ adb exec-out screencap -p > screenshot_01_apps.png
 
 ## Phase 6: Documentation
 
-### Findings Summary
+### Findings summary
 
-**Stalkerware Indicators Found:**
+**Stalkerware indicators found:**
 - [ ] Known stalkerware package names
 - [ ] Unknown device admin apps
 - [ ] Suspicious accessibility services
@@ -294,24 +256,15 @@ adb exec-out screencap -p > screenshot_01_apps.png
 - [ ] Hidden/disabled apps
 - [ ] Excessive permissions on unknown apps
 
-**Confidence Level:**
+**Confidence level:**
 - [ ] HIGH - Multiple indicators, known stalkerware domains
 - [ ] MEDIUM - Suspicious apps/behaviour but not confirmed
 - [ ] LOW - No clear indicators found
 - [ ] NONE - Device appears clean
 
-**Detailed Notes:**
+**Detailed Notes:** _________________________________________
 
-_________________________________________
-
-_________________________________________
-
-_________________________________________
-
-_________________________________________
-
-
-### Evidence Collected:
+### Evidence collected:
 - [ ] PiRogue capture files
 - [ ] App lists (third-party, system, disabled)
 - [ ] Screenshots of suspicious apps
@@ -323,12 +276,12 @@ _________________________________________
 
 ---
 
-## Phase 7: Next Steps
+## Phase 7: Next steps
 
 Based on findings:
 
 **If HIGH confidence stalkerware:**
-- [ ] Follow EMERGENCY.md protocol
+- [ ] Follow [emergency protocol](emergency.md) protocol
 - [ ] Contact DV advocate immediately
 - [ ] Do NOT remove yet if client at risk
 - [ ] Preserve all evidence
