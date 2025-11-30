@@ -1,4 +1,4 @@
-# Android Device Inspection Checklist
+# Android device inspection checklist
 
 **Print this and use during device analysis**
 
